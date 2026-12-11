@@ -14,8 +14,8 @@ This approach enhances transparency, aids in combating misinformation, and build
 ### Task 1: Detection of AI-Generated Images
 - Classifying images into real or AI-generated.
 - **Results:**
-  - F1 Score: `95.56%`
-  - Recall: `97.93%`
+  - F1 Score: `95.51%`
+  - Recall: `97.83%`
   - Precision: `93.31%`
 
 ### Task 2: Artifact Identification & Explanation
